@@ -1,0 +1,64 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 5,
+  "metadata": {
+    "kernelspec": {
+      "display_name": "IJulia 1.9.3",
+      "language": "julia",
+      "name": "ijulia-1.9"
+    },
+    "language_info": {
+      "file_extension": ".jl",
+      "name": "julia",
+      "version": "1.9.3"
+    },
+    "engee": {}
+  },
+  "cells": [
+    {
+      "id": "bc1e98c2",
+      "cell_type": "code",
+      "source": [
+        "using Dates\nW = \"/user/LR12-14/LR14\"\nOLD = \"/user/.user_venvs/py3.11/bin/python3\"\nNEW = \"/user/lr14_torch251\"\nwrite(joinpath(W, \"lr14_versions.py\"), \"\"\"\nimport hashlib, torch, torchvision\nfrom PIL import Image\nimport lab14_lib as lab\ncontent, style, a, b = lab.variant_settings(2)\nc, s = lab.load(content, a[\"size\"]), lab.load(style, a[\"size\"])\nlab.vgg()\ntorch.set_num_threads(3)\nresult, _ = lab.stylize(c, s, a)\nname = \"A_torch_\" + torch.__version__ + \".png\"\nlab.save(result, name)\nsha = hashlib.sha256(Image.open(name).convert(\"RGB\").tobytes()).hexdigest()\nprint(torch.__version__, torchvision.__version__, sha, lab.metrics(result, c, s))\n\"\"\")\nprintln(\"Запуск: \", now(UTC), \" UTC; Julia \", VERSION)\ncd(W)\nprint(read(`$OLD lr14_versions.py`, String))\nrun(`$OLD -m venv $NEW`)\nrun(`$NEW/bin/python -m pip install -q torch==2.5.1+cpu torchvision==0.20.1+cpu numpy==2.1.3 Pillow==11.1.0 --extra-index-url https://download.pytorch.org/whl/cpu`)\nprint(read(`$NEW/bin/python lr14_versions.py`, String))"
+      ],
+      "execution_count": 0,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": "Запуск: 2026-11-28T22:29:58.716 UTC; Julia 1.12.6\n2.4.1+cpu 0.19.1+cpu 9eacb4bd7e8ad289fba1b09959e334f64054a85ad8f480e237f99ba5f5fd5006 {'content_dist': 0.3662, 'style_dist': 0.543, 'ssim': 0.8057, 'color_dist': 0.0061}\n"
+        },
+        {
+          "output_type": "stream",
+          "name": "stderr",
+          "text": "\n[notice] A new release of pip is available: 24.0 -> 26.3\n[notice] To update, run: python -m pip install --upgrade pip\n"
+        },
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": "2.5.1+cpu 0.20.1+cpu 9eacb4bd7e8ad289fba1b09959e334f64054a85ad8f480e237f99ba5f5fd5006 {'content_dist': 0.3662, 'style_dist': 0.543, 'ssim': 0.8057, 'color_dist': 0.0061}\n"
+        }
+      ],
+      "metadata": {
+        "name": " ",
+        "engee": {
+          "isDisplay": true,
+          "isParagraph": false,
+          "isClosedParagraph": false,
+          "amountHideCellsInside": 0,
+          "codeOutputView": "col",
+          "codeOutputHidden": false,
+          "outputInfo": {
+            "isExpanded": false,
+            "scrollTop": 0
+          },
+          "maskInfo": {
+            "isMaskVisible": true,
+            "isEditorVisible": true,
+            "isAutoplayActive": false
+          }
+        }
+      }
+    }
+  ]
+}

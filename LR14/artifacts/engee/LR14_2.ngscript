@@ -21,19 +21,98 @@
       "source": [
         "# Среда и фоновый запуск\nusing Dates, SHA\nW = \"/user/LR12-14/LR14\"\nPY = \"/user/.user_venvs/py3.11/bin/python3\"\nprintln(\"UTC: \", now(UTC), \"; Julia \", VERSION)\nfor f in (\"journal.md\", \"lr14_variant2.py\")\n    println(f, \" SHA-256 \", bytes2hex(open(sha256, joinpath(W, f))))\nend\ncmd = \"cd '$W' && setsid nohup flock -n .run.lock sh run_v02.sh '$PY' > out_v02.txt 2> err_v02.txt < /dev/null &\"\nrun(`sh -c $cmd`)\nprintln(\"Фоновый запуск: \", now(UTC), \" UTC\")\n\n"
       ],
-      "metadata": {},
+      "execution_count": 0,
       "outputs": [],
-      "execution_count": null
+      "metadata": {
+        "name": "Section name",
+        "engee": {
+          "isDisplay": true,
+          "isParagraph": false,
+          "isClosedParagraph": false,
+          "amountHideCellsInside": 0,
+          "codeOutputView": "col",
+          "codeOutputHidden": false,
+          "outputInfo": {
+            "isExpanded": false,
+            "scrollTop": 0
+          },
+          "maskInfo": {
+            "isMaskVisible": true,
+            "isEditorVisible": true,
+            "isAutoplayActive": false
+          }
+        }
+      }
     },
     {
       "id": "lr14-2",
       "cell_type": "code",
       "source": [
-        "# Ход расчёта\nfor f in (\"out_v02.txt\", \"err_v02.txt\")\n    p = joinpath(W, f)\n    isfile(p) && println(f, \": \", join(last(readlines(p), 3), \"\\n\"))\nend\n"
+        "# Ход расчёта\nW = \"/user/LR12-14/LR14\"\nfor f in (\"out_v02.txt\", \"err_v02.txt\")\n    p = joinpath(W, f)\n    isfile(p) && println(f, \": \", join(last(readlines(p), 3), \"\\n\"))\nend\n"
       ],
-      "metadata": {},
-      "outputs": [],
-      "execution_count": null
+      "execution_count": 0,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": "out_v02.txt: B {'config': {'size': 192, 'content_layer': 'relu4_2', 'style_layers': ('relu1_1', 'relu2_1'), 'ratio': 0.01, 'init': 'content', 'steps': 40, 'color': 'full', 'seed': 101}, 'threads': 3, 'seconds': 22.62175454944372, 'evals': 43, 'sha256_rgb': 'eac42549c494f5d9424047bea8014dd63689b554768741da551d378ebac2e6d8', 'loss_first': (0.0, 2561.2977147102356), 'loss_last': (14850.7255859375, 789.388045668602), 'metrics': {'content_dist': 0.0583, 'style_dist': 1.0634, 'ssim': 0.9402, 'color_dist': 0.009}}\nA_repeat {'config': {'size': 192, 'content_layer': 'relu4_2', 'style_layers': ('relu1_1', 'relu2_1', 'relu3_1', 'relu4_1', 'relu5_1'), 'ratio': 0.01, 'init': 'content', 'steps': 40, 'color': 'full', 'seed': 101}, 'threads': 3, 'seconds': 30.068465484306216, 'evals': 43, 'sha256_rgb': '9eacb4bd7e8ad289fba1b09959e334f64054a85ad8f480e237f99ba5f5fd5006', 'loss_first': (0.0, 87148.95248413086), 'loss_last': (607382.25, 8087.72087097168), 'metrics': {'content_dist': 0.3662, 'style_dist': 0.543, 'ssim': 0.8057, 'color_dist': 0.0061}}\nA_threads1 {'config': {'size': 192, 'content_layer': 'relu4_2', 'style_layers': ('relu1_1', 'relu2_1', 'relu3_1', 'relu4_1', 'relu5_1'), 'ratio': 0.01, 'init': 'content', 'steps': 40, 'color': 'full', 'seed': 101}, 'threads': 1, 'seconds': 66.98822504281998, 'evals': 43, 'sha256_rgb': '69c734c0e84f60629b7392b5d4a3a7e0bff58cc14fd9c985e9b63b01f5cce424', 'loss_first': (0.0, 87148.95248413086), 'loss_last': (607049.25, 8092.55838394165), 'metrics': {'content_dist': 0.3653, 'style_dist': 0.5434, 'ssim': 0.8064, 'color_dist': 0.0061}}\nerr_v02.txt: \rLoading pipeline components...:   0%|          | 0/5 [00:00<?, ?it/s]\rLoading pipeline components...:  20%|██        | 1/5 [00:00<00:01,  2.93it/s]\rLoading pipeline components...:  60%|██████    | 3/5 [00:00<00:00,  6.51it/s]\rLoading pipeline components...:  80%|████████  | 4/5 [00:00<00:00,  5.64it/s]`torch_dtype` is deprecated! Use `dtype` instead!\n\rLoading pipeline components...: 100%|██████████| 5/5 [00:01<00:00,  2.10it/s]\rLoading pipeline components...: 100%|██████████| 5/5 [00:01<00:00,  2.74it/s]\nYou have disabled the safety checker for <class 'diffusers.pipelines.stable_diffusion.pipeline_stable_diffusion.StableDiffusionPipeline'> by passing `safety_checker=None`. Ensure that you abide to the conditions of the Stable Diffusion license and do not expose unfiltered results in services or applications open to the public. Both the diffusers team and Hugging Face strongly recommend to keep the safety filter enabled in all public facing circumstances, disabling it only for use-cases that involve analyzing network behavior or auditing its results. For more information, please have a look at https://github.com/huggingface/diffusers/pull/254 .\n"
+        }
+      ],
+      "metadata": {
+        "name": "Section name",
+        "engee": {
+          "isDisplay": true,
+          "isParagraph": false,
+          "isClosedParagraph": false,
+          "amountHideCellsInside": 0,
+          "codeOutputView": "col",
+          "codeOutputHidden": false,
+          "outputInfo": {
+            "isExpanded": false,
+            "scrollTop": 45.5
+          },
+          "maskInfo": {
+            "isMaskVisible": true,
+            "isEditorVisible": true,
+            "isAutoplayActive": false
+          }
+        }
+      }
+    },
+    {
+      "id": "1cb03bdf",
+      "cell_type": "code",
+      "source": [
+        "using Dates\ncd(\"/user/LR12-14/LR14\")\nprintln(\"Просмотр сохранённых результатов: \", now(UTC), \" UTC; Julia \", VERSION)\nfor f in (\"out_main.txt\", \"out_repeat.txt\", \"demo/out_demo.txt\", \"out_v02.txt\")\n    isfile(f) && println(\"\\n== \", f, \"\\n\", read(f, String))\nend"
+      ],
+      "execution_count": 0,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": "Просмотр сохранённых результатов: 2026-11-28T21:51:13.198 UTC; Julia 1.12.6\n\n== out_v02.txt\nA {'config': {'size': 192, 'content_layer': 'relu4_2', 'style_layers': ('relu1_1', 'relu2_1', 'relu3_1', 'relu4_1', 'relu5_1'), 'ratio': 0.01, 'init': 'content', 'steps': 40, 'color': 'full', 'seed': 101}, 'threads': 3, 'seconds': 27.088606137782335, 'evals': 43, 'sha256_rgb': '9eacb4bd7e8ad289fba1b09959e334f64054a85ad8f480e237f99ba5f5fd5006', 'loss_first': (0.0, 87148.95248413086), 'loss_last': (607382.25, 8087.72087097168), 'metrics': {'content_dist': 0.3662, 'style_dist': 0.543, 'ssim': 0.8057, 'color_dist': 0.0061}}\nB {'config': {'size': 192, 'content_layer': 'relu4_2', 'style_layers': ('relu1_1', 'relu2_1'), 'ratio': 0.01, 'init': 'content', 'steps': 40, 'color': 'full', 'seed': 101}, 'threads': 3, 'seconds': 22.62175454944372, 'evals': 43, 'sha256_rgb': 'eac42549c494f5d9424047bea8014dd63689b554768741da551d378ebac2e6d8', 'loss_first': (0.0, 2561.2977147102356), 'loss_last': (14850.7255859375, 789.388045668602), 'metrics': {'content_dist': 0.0583, 'style_dist': 1.0634, 'ssim': 0.9402, 'color_dist': 0.009}}\nA_repeat {'config': {'size': 192, 'content_layer': 'relu4_2', 'style_layers': ('relu1_1', 'relu2_1', 'relu3_1', 'relu4_1', 'relu5_1'), 'ratio': 0.01, 'init': 'content', 'steps': 40, 'color': 'full', 'seed': 101}, 'threads': 3, 'seconds': 30.068465484306216, 'evals': 43, 'sha256_rgb': '9eacb4bd7e8ad289fba1b09959e334f64054a85ad8f480e237f99ba5f5fd5006', 'loss_first': (0.0, 87148.95248413086), 'loss_last': (607382.25, 8087.72087097168), 'metrics': {'content_dist': 0.3662, 'style_dist': 0.543, 'ssim': 0.8057, 'color_dist': 0.0061}}\nA_threads1 {'config': {'size': 192, 'content_layer': 'relu4_2', 'style_layers': ('relu1_1', 'relu2_1', 'relu3_1', 'relu4_1', 'relu5_1'), 'ratio': 0.01, 'init': 'content', 'steps': 40, 'color': 'full', 'seed': 101}, 'threads': 1, 'seconds': 66.98822504281998, 'evals': 43, 'sha256_rgb': '69c734c0e84f60629b7392b5d4a3a7e0bff58cc14fd9c985e9b63b01f5cce424', 'loss_first': (0.0, 87148.95248413086), 'loss_last': (607049.25, 8092.55838394165), 'metrics': {'content_dist': 0.3653, 'style_dist': 0.5434, 'ssim': 0.8064, 'color_dist': 0.0061}}\n\n"
+        }
+      ],
+      "metadata": {
+        "name": "Section name",
+        "engee": {
+          "isDisplay": true,
+          "isParagraph": false,
+          "isClosedParagraph": false,
+          "amountHideCellsInside": 0,
+          "codeOutputView": "col",
+          "codeOutputHidden": false,
+          "outputInfo": {
+            "isExpanded": false,
+            "scrollTop": 0
+          },
+          "maskInfo": {
+            "isMaskVisible": true,
+            "isEditorVisible": true,
+            "isAutoplayActive": false
+          }
+        }
+      }
     }
   ]
 }
