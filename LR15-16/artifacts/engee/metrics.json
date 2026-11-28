@@ -1,0 +1,214 @@
+{
+  "raw": {
+    "rows": [
+      {
+        "theme": "industrial robotic arms on an assembly line",
+        "seed": 101,
+        "clip_brief": 16.636741638183594,
+        "clip_theme": 26.517763137817383,
+        "edge": 0.06944059580564499
+      },
+      {
+        "theme": "a walking legged robot",
+        "seed": 102,
+        "clip_brief": 21.959941864013672,
+        "clip_theme": 20.202136993408203,
+        "edge": 0.07043663412332535
+      },
+      {
+        "theme": "an underwater exploration drone",
+        "seed": 103,
+        "clip_brief": 23.076295852661133,
+        "clip_theme": 20.320276260375977,
+        "edge": 0.07396702468395233
+      },
+      {
+        "theme": "a robot rover on the surface of Mars",
+        "seed": 104,
+        "clip_brief": 17.599088668823242,
+        "clip_theme": 26.670608520507812,
+        "edge": 0.04205470159649849
+      },
+      {
+        "theme": "a robotic arm sorting parcels",
+        "seed": 105,
+        "clip_brief": 17.377290725708008,
+        "clip_theme": 26.74933624267578,
+        "edge": 0.0644117221236229
+      },
+      {
+        "theme": "two small soccer robots competing",
+        "seed": 106,
+        "clip_brief": 24.134435653686523,
+        "clip_theme": 26.002614974975586,
+        "edge": 0.061040010303258896
+      }
+    ],
+    "diversity": 0.2986913025379181,
+    "means": {
+      "clip_brief": 20.130632400512695,
+      "clip_theme": 24.41045602162679,
+      "edge": 0.06355844810605049
+    }
+  },
+  "A": {
+    "rows": [
+      {
+        "theme": "industrial robotic arms on an assembly line",
+        "seed": 101,
+        "clip_brief": 15.574148178100586,
+        "clip_theme": 25.353357315063477,
+        "edge": 0.08951865881681442,
+        "content_dist": 0.4129,
+        "style_dist": 0.5449,
+        "ssim": 0.8505,
+        "color_dist": 0.0486
+      },
+      {
+        "theme": "a walking legged robot",
+        "seed": 102,
+        "clip_brief": 16.936359405517578,
+        "clip_theme": 20.846050262451172,
+        "edge": 0.08752024918794632,
+        "content_dist": 0.3881,
+        "style_dist": 0.5734,
+        "ssim": 0.8273,
+        "color_dist": 0.0478
+      },
+      {
+        "theme": "an underwater exploration drone",
+        "seed": 103,
+        "clip_brief": 17.338102340698242,
+        "clip_theme": 21.275585174560547,
+        "edge": 0.08960571140050888,
+        "content_dist": 0.3979,
+        "style_dist": 0.4684,
+        "ssim": 0.8507,
+        "color_dist": 0.0222
+      },
+      {
+        "theme": "a robot rover on the surface of Mars",
+        "seed": 104,
+        "clip_brief": 14.089202880859375,
+        "clip_theme": 26.728439331054688,
+        "edge": 0.06130576133728027,
+        "content_dist": 0.3938,
+        "style_dist": 0.51,
+        "ssim": 0.8168,
+        "color_dist": 0.1451
+      },
+      {
+        "theme": "a robotic arm sorting parcels",
+        "seed": 105,
+        "clip_brief": 13.54859733581543,
+        "clip_theme": 27.823486328125,
+        "edge": 0.08389993011951447,
+        "content_dist": 0.4148,
+        "style_dist": 0.549,
+        "ssim": 0.8479,
+        "color_dist": 0.0707
+      },
+      {
+        "theme": "two small soccer robots competing",
+        "seed": 106,
+        "clip_brief": 19.80351448059082,
+        "clip_theme": 22.05577850341797,
+        "edge": 0.08090923726558685,
+        "content_dist": 0.3971,
+        "style_dist": 0.5633,
+        "ssim": 0.8073,
+        "color_dist": 0.0071
+      }
+    ],
+    "diversity": 0.24216371774673462,
+    "means": {
+      "clip_brief": 16.21498743693034,
+      "clip_theme": 24.01378281911214,
+      "edge": 0.08212659135460854,
+      "content_dist": 0.40076666666666666,
+      "style_dist": 0.5348333333333334,
+      "ssim": 0.8334166666666667,
+      "color_dist": 0.05691666666666667
+    }
+  },
+  "B": {
+    "rows": [
+      {
+        "theme": "industrial robotic arms on an assembly line",
+        "seed": 101,
+        "clip_brief": 16.376110076904297,
+        "clip_theme": 27.981191635131836,
+        "edge": 0.11404039710760117,
+        "content_dist": 0.4796,
+        "style_dist": 1.0212,
+        "ssim": 0.7315,
+        "color_dist": 0.0546
+      },
+      {
+        "theme": "a walking legged robot",
+        "seed": 102,
+        "clip_brief": 17.470476150512695,
+        "clip_theme": 21.662113189697266,
+        "edge": 0.10527732968330383,
+        "content_dist": 0.4271,
+        "style_dist": 1.0156,
+        "ssim": 0.7475,
+        "color_dist": 0.0549
+      },
+      {
+        "theme": "an underwater exploration drone",
+        "seed": 103,
+        "clip_brief": 18.946796417236328,
+        "clip_theme": 21.000755310058594,
+        "edge": 0.11096229404211044,
+        "content_dist": 0.4079,
+        "style_dist": 0.9735,
+        "ssim": 0.7749,
+        "color_dist": 0.0281
+      },
+      {
+        "theme": "a robot rover on the surface of Mars",
+        "seed": 104,
+        "clip_brief": 14.288228988647461,
+        "clip_theme": 26.181354522705078,
+        "edge": 0.07938479632139206,
+        "content_dist": 0.482,
+        "style_dist": 0.7661,
+        "ssim": 0.6549,
+        "color_dist": 0.1516
+      },
+      {
+        "theme": "a robotic arm sorting parcels",
+        "seed": 105,
+        "clip_brief": 14.162325859069824,
+        "clip_theme": 28.633440017700195,
+        "edge": 0.10287712514400482,
+        "content_dist": 0.4784,
+        "style_dist": 0.9533,
+        "ssim": 0.7419,
+        "color_dist": 0.0769
+      },
+      {
+        "theme": "two small soccer robots competing",
+        "seed": 106,
+        "clip_brief": 19.70270538330078,
+        "clip_theme": 24.342254638671875,
+        "edge": 0.09733586758375168,
+        "content_dist": 0.4328,
+        "style_dist": 0.9655,
+        "ssim": 0.6958,
+        "color_dist": 0.0106
+      }
+    ],
+    "diversity": 0.25435730814933777,
+    "means": {
+      "clip_brief": 16.824440479278564,
+      "clip_theme": 24.966851552327473,
+      "edge": 0.10164630164702733,
+      "content_dist": 0.4513,
+      "style_dist": 0.9492,
+      "ssim": 0.7244166666666667,
+      "color_dist": 0.06278333333333333
+    }
+  }
+}

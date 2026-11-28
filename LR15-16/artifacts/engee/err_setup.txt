@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/user/LR15-16/lr1516_variant2.py", line 16, in <module>
+    import lab1516_lib as lab
+  File "/user/LR15-16/lab1516_lib.py", line 10, in <module>
+    import lab14_lib as S
+  File "/user/LR15-16/lab14_lib.py", line 9, in <module>
+    from torchvision.models import vgg19, VGG19_Weights
+ModuleNotFoundError: No module named 'torchvision'

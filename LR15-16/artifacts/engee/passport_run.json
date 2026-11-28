@@ -1,0 +1,502 @@
+{
+  "variant": 2,
+  "client": 1,
+  "spec_sha256": "7c33d5f05269e39b67f6ad721a5cf3db63072c9feda6b5eebaafd440a749947b",
+  "marking": "Создано с применением ИИ",
+  "generation": {
+    "model": "stabilityai/sd-turbo",
+    "revision": "b261bac6fd2cf515557d5d0707481eafa0485ec2",
+    "seeds": [
+      101,
+      102,
+      103,
+      104,
+      105,
+      106
+    ],
+    "size": 512,
+    "steps": 1,
+    "guidance": 0.0,
+    "dtype": "float32",
+    "threads": 2,
+    "prompts": [
+      "Editorial robotics festival poster, glowing articulated mechanical arm silhouette over an assembly line, industrial conveyors, deep navy and amber, clean composition, no text, no logos, no people",
+      "Editorial robotics festival poster, glowing articulated mechanical arm silhouette beside a walking legged robot, testing platform, deep navy and amber, clean composition, no text, no logos, no people",
+      "Editorial robotics festival poster, glowing articulated mechanical arm silhouette reaching from an underwater exploration drone, seabed, deep navy and amber, clean composition, no text, no logos, no people",
+      "Editorial robotics festival poster, glowing articulated mechanical arm silhouette on a Mars rover, rocky planet surface, deep navy and amber, clean composition, no text, no logos, no people",
+      "Editorial robotics festival poster, glowing articulated mechanical arm silhouette sorting parcels, boxes on a conveyor belt, deep navy and amber, clean composition, no text, no logos, no people",
+      "Editorial robotics festival poster, glowing articulated mechanical arm silhouette framing two small soccer robots and a ball, indoor field, deep navy and amber, clean composition, no text, no logos, no people"
+    ],
+    "origin": "вариант 2, общий бриф и темы семестра"
+  },
+  "transfer": {
+    "config": {
+      "size": 192,
+      "content_layer": "relu4_2",
+      "style_layers": [
+        "relu1_1",
+        "relu2_1",
+        "relu3_1",
+        "relu4_1",
+        "relu5_1"
+      ],
+      "ratio": 0.01,
+      "init": "content",
+      "steps": 40,
+      "color": "full",
+      "seed": 101
+    },
+    "scale": 10000.0,
+    "image": "style_hokusai.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Tsunami_by_hokusai_19th_century.jpg",
+    "license": "Public Domain Mark 1.0",
+    "sha256": "30c170260de393f51bd592adacc6f0714b60f157c09744e9c5b6d46e6a613718",
+    "weights": "VGG19_Weights.IMAGENET1K_V1",
+    "threads": 3
+  },
+  "branches": {
+    "A": [
+      "unsharp",
+      "style"
+    ],
+    "B": [
+      "style",
+      "unsharp"
+    ]
+  },
+  "unsharp": {
+    "amount": 1.0,
+    "sigma": 1.0,
+    "threads": 3
+  },
+  "evaluation": {
+    "model": "openai/clip-vit-large-patch14",
+    "revision": "32bd64288804d66eefd0ccbe215aa642df71cc41",
+    "threads": 3
+  },
+  "environment": {
+    "python": "3.11.11",
+    "system": "Linux-6.8.0-136-generic-x86_64-with-glibc2.35",
+    "cpu": "x86_64",
+    "machine": "x86_64",
+    "threads_available": 112,
+    "torch": "2.4.1+cpu",
+    "torchvision": "0.19.1+cpu",
+    "diffusers": "0.32.2",
+    "transformers": "4.57.6",
+    "numpy": "2.1.3",
+    "Pillow": "11.1.0"
+  },
+  "sources": {
+    "lr1516_variant2.py": "80bb72213ca421d127d3838853c630e88c2725eab5b49b8726ac764e45251b56",
+    "lab1516_lib.py": "b7d37dbbf27d25f2631266653474ac96fc554c507d752dc1581b763234e48fd6",
+    "lab14_lib.py": "ea408f74cfa6d6efa91e6fdaa6a77dbdff8535e3985015b1988cedcedf95daa6",
+    "lab09_llm.py": "5eabb31fd8ba76f103020177acfb04cdb2127352cbddf22e67f2c0b4835abcb5"
+  },
+  "started_utc": "2026-11-28T09:43:27.276355+00:00",
+  "prompt_tokens": [
+    39,
+    38,
+    39,
+    38,
+    39,
+    41
+  ],
+  "automatic": {
+    "raw": {
+      "rows": [
+        {
+          "theme": "industrial robotic arms on an assembly line",
+          "seed": 101,
+          "clip_brief": 16.636741638183594,
+          "clip_theme": 26.517763137817383,
+          "edge": 0.06944059580564499
+        },
+        {
+          "theme": "a walking legged robot",
+          "seed": 102,
+          "clip_brief": 21.959941864013672,
+          "clip_theme": 20.202136993408203,
+          "edge": 0.07043663412332535
+        },
+        {
+          "theme": "an underwater exploration drone",
+          "seed": 103,
+          "clip_brief": 23.076295852661133,
+          "clip_theme": 20.320276260375977,
+          "edge": 0.07396702468395233
+        },
+        {
+          "theme": "a robot rover on the surface of Mars",
+          "seed": 104,
+          "clip_brief": 17.599088668823242,
+          "clip_theme": 26.670608520507812,
+          "edge": 0.04205470159649849
+        },
+        {
+          "theme": "a robotic arm sorting parcels",
+          "seed": 105,
+          "clip_brief": 17.377290725708008,
+          "clip_theme": 26.74933624267578,
+          "edge": 0.0644117221236229
+        },
+        {
+          "theme": "two small soccer robots competing",
+          "seed": 106,
+          "clip_brief": 24.134435653686523,
+          "clip_theme": 26.002614974975586,
+          "edge": 0.061040010303258896
+        }
+      ],
+      "diversity": 0.2986913025379181,
+      "means": {
+        "clip_brief": 20.130632400512695,
+        "clip_theme": 24.41045602162679,
+        "edge": 0.06355844810605049
+      }
+    },
+    "A": {
+      "rows": [
+        {
+          "theme": "industrial robotic arms on an assembly line",
+          "seed": 101,
+          "clip_brief": 15.574148178100586,
+          "clip_theme": 25.353357315063477,
+          "edge": 0.08951865881681442,
+          "content_dist": 0.4129,
+          "style_dist": 0.5449,
+          "ssim": 0.8505,
+          "color_dist": 0.0486
+        },
+        {
+          "theme": "a walking legged robot",
+          "seed": 102,
+          "clip_brief": 16.936359405517578,
+          "clip_theme": 20.846050262451172,
+          "edge": 0.08752024918794632,
+          "content_dist": 0.3881,
+          "style_dist": 0.5734,
+          "ssim": 0.8273,
+          "color_dist": 0.0478
+        },
+        {
+          "theme": "an underwater exploration drone",
+          "seed": 103,
+          "clip_brief": 17.338102340698242,
+          "clip_theme": 21.275585174560547,
+          "edge": 0.08960571140050888,
+          "content_dist": 0.3979,
+          "style_dist": 0.4684,
+          "ssim": 0.8507,
+          "color_dist": 0.0222
+        },
+        {
+          "theme": "a robot rover on the surface of Mars",
+          "seed": 104,
+          "clip_brief": 14.089202880859375,
+          "clip_theme": 26.728439331054688,
+          "edge": 0.06130576133728027,
+          "content_dist": 0.3938,
+          "style_dist": 0.51,
+          "ssim": 0.8168,
+          "color_dist": 0.1451
+        },
+        {
+          "theme": "a robotic arm sorting parcels",
+          "seed": 105,
+          "clip_brief": 13.54859733581543,
+          "clip_theme": 27.823486328125,
+          "edge": 0.08389993011951447,
+          "content_dist": 0.4148,
+          "style_dist": 0.549,
+          "ssim": 0.8479,
+          "color_dist": 0.0707
+        },
+        {
+          "theme": "two small soccer robots competing",
+          "seed": 106,
+          "clip_brief": 19.80351448059082,
+          "clip_theme": 22.05577850341797,
+          "edge": 0.08090923726558685,
+          "content_dist": 0.3971,
+          "style_dist": 0.5633,
+          "ssim": 0.8073,
+          "color_dist": 0.0071
+        }
+      ],
+      "diversity": 0.24216371774673462,
+      "means": {
+        "clip_brief": 16.21498743693034,
+        "clip_theme": 24.01378281911214,
+        "edge": 0.08212659135460854,
+        "content_dist": 0.40076666666666666,
+        "style_dist": 0.5348333333333334,
+        "ssim": 0.8334166666666667,
+        "color_dist": 0.05691666666666667
+      }
+    },
+    "B": {
+      "rows": [
+        {
+          "theme": "industrial robotic arms on an assembly line",
+          "seed": 101,
+          "clip_brief": 16.376110076904297,
+          "clip_theme": 27.981191635131836,
+          "edge": 0.11404039710760117,
+          "content_dist": 0.4796,
+          "style_dist": 1.0212,
+          "ssim": 0.7315,
+          "color_dist": 0.0546
+        },
+        {
+          "theme": "a walking legged robot",
+          "seed": 102,
+          "clip_brief": 17.470476150512695,
+          "clip_theme": 21.662113189697266,
+          "edge": 0.10527732968330383,
+          "content_dist": 0.4271,
+          "style_dist": 1.0156,
+          "ssim": 0.7475,
+          "color_dist": 0.0549
+        },
+        {
+          "theme": "an underwater exploration drone",
+          "seed": 103,
+          "clip_brief": 18.946796417236328,
+          "clip_theme": 21.000755310058594,
+          "edge": 0.11096229404211044,
+          "content_dist": 0.4079,
+          "style_dist": 0.9735,
+          "ssim": 0.7749,
+          "color_dist": 0.0281
+        },
+        {
+          "theme": "a robot rover on the surface of Mars",
+          "seed": 104,
+          "clip_brief": 14.288228988647461,
+          "clip_theme": 26.181354522705078,
+          "edge": 0.07938479632139206,
+          "content_dist": 0.482,
+          "style_dist": 0.7661,
+          "ssim": 0.6549,
+          "color_dist": 0.1516
+        },
+        {
+          "theme": "a robotic arm sorting parcels",
+          "seed": 105,
+          "clip_brief": 14.162325859069824,
+          "clip_theme": 28.633440017700195,
+          "edge": 0.10287712514400482,
+          "content_dist": 0.4784,
+          "style_dist": 0.9533,
+          "ssim": 0.7419,
+          "color_dist": 0.0769
+        },
+        {
+          "theme": "two small soccer robots competing",
+          "seed": 106,
+          "clip_brief": 19.70270538330078,
+          "clip_theme": 24.342254638671875,
+          "edge": 0.09733586758375168,
+          "content_dist": 0.4328,
+          "style_dist": 0.9655,
+          "ssim": 0.6958,
+          "color_dist": 0.0106
+        }
+      ],
+      "diversity": 0.25435730814933777,
+      "means": {
+        "clip_brief": 16.824440479278564,
+        "clip_theme": 24.966851552327473,
+        "edge": 0.10164630164702733,
+        "content_dist": 0.4513,
+        "style_dist": 0.9492,
+        "ssim": 0.7244166666666667,
+        "color_dist": 0.06278333333333333
+      }
+    }
+  },
+  "files": {
+    "raw1": {
+      "seconds": 35.63432790711522,
+      "rgb_sha256": "844effe66e06ff946efd33185fafa1d47935fbb1879d9c3b37a65def23daa073"
+    },
+    "raw2": {
+      "seconds": 24.957823369652033,
+      "rgb_sha256": "b2ea3d85d59836f6f23bd1dab859c04cb665e898699196d40d2d10d5f6c99789"
+    },
+    "raw3": {
+      "seconds": 24.639497216790915,
+      "rgb_sha256": "15328abc2131f6367674047acb44681a48101b5963eeece5b759b2b96305156b"
+    },
+    "raw4": {
+      "seconds": 23.92671531252563,
+      "rgb_sha256": "57985441c2f81a535243539a3d30be4057ea442eb727f9a08be4a0c86e8b8f3f"
+    },
+    "raw5": {
+      "seconds": 24.026186037808657,
+      "rgb_sha256": "6bac2da9daa86a3f8f449f7eb739f1d362fceb61e4a2bec0d6b40571a387896e"
+    },
+    "raw6": {
+      "seconds": 23.909271776676178,
+      "rgb_sha256": "c591e83f268c152e935b89047c224241742b9a7cdf69e71a9f9606e75c1729a2"
+    },
+    "A1": {
+      "seconds": 24.4253566917032,
+      "rgb_sha256": "34db64d00016dfdfe52a4c89526bc93263905f2055d8786250fa16e84d3e6211",
+      "loss_first": [
+        0.0,
+        132642.26913452148
+      ],
+      "loss_last": [
+        840865.875,
+        8864.262104034424
+      ],
+      "loss_evals": 44
+    },
+    "A2": {
+      "seconds": 11.032829858362675,
+      "rgb_sha256": "360443183c95797a3cedcdd66fb76505f4af93cf44fd78be5188e078574fa06d",
+      "loss_first": [
+        0.0,
+        147273.6930847168
+      ],
+      "loss_last": [
+        887817.3125,
+        8590.267300605774
+      ],
+      "loss_evals": 43
+    },
+    "A3": {
+      "seconds": 12.86927199922502,
+      "rgb_sha256": "7fd0ad1f537f0c11abe1d8d309224c5d57033a26292bd197c8c2d32eb63621dc",
+      "loss_first": [
+        0.0,
+        176252.32696533203
+      ],
+      "loss_last": [
+        678486.625,
+        6384.703516960144
+      ],
+      "loss_evals": 44
+    },
+    "A4": {
+      "seconds": 14.251042695716023,
+      "rgb_sha256": "8c59f0b2cf0f07c2dcd532e675b3f2ea177842ec6beae7247a7545c9a7aabb25",
+      "loss_first": [
+        0.0,
+        32280.454635620117
+      ],
+      "loss_last": [
+        284530.46875,
+        5530.956387519836
+      ],
+      "loss_evals": 43
+    },
+    "A5": {
+      "seconds": 14.749957345426083,
+      "rgb_sha256": "fc315904bc4ab6b715530119f63a6d186e472ec66a04d671fd9cd3e8d5d989bb",
+      "loss_first": [
+        0.0,
+        208284.49249267578
+      ],
+      "loss_last": [
+        1068996.0,
+        9236.472845077515
+      ],
+      "loss_evals": 44
+    },
+    "A6": {
+      "seconds": 14.437426175922155,
+      "rgb_sha256": "39f595da65a643f4878dd974e01346fdfb6ea0e422d176a6c27f1adef62ac2c8",
+      "loss_first": [
+        0.0,
+        177620.20111083984
+      ],
+      "loss_last": [
+        985831.25,
+        9355.988502502441
+      ],
+      "loss_evals": 43
+    },
+    "B1": {
+      "seconds": 14.129384379833937,
+      "rgb_sha256": "66f008be2f929de5b0e3baac7ead408bc68f244427e9eaf3f03dcd04c2d50f24",
+      "loss_first": [
+        0.0,
+        56545.72010040283
+      ],
+      "loss_last": [
+        587486.375,
+        7695.581316947937
+      ],
+      "loss_evals": 43
+    },
+    "B2": {
+      "seconds": 14.562861260026693,
+      "rgb_sha256": "c635e66c82747ac5b4d47852422567805cab78925840caff9f68cc4d8e51ecd8",
+      "loss_first": [
+        0.0,
+        60677.6762008667
+      ],
+      "loss_last": [
+        594661.875,
+        7483.028769493103
+      ],
+      "loss_evals": 43
+    },
+    "B3": {
+      "seconds": 14.158198297023773,
+      "rgb_sha256": "df7c7a44e2e8727559683dc46ef0368656f00d2a3256882af60fadea1001efb7",
+      "loss_first": [
+        0.0,
+        56605.567932128906
+      ],
+      "loss_last": [
+        433755.6875,
+        5574.723482131958
+      ],
+      "loss_evals": 43
+    },
+    "B4": {
+      "seconds": 13.5651625264436,
+      "rgb_sha256": "66d514968e7d95907ae7d34ea44cfbe95f0602751ca5d5153f090ffe44dfc97d",
+      "loss_first": [
+        0.0,
+        19271.775484085083
+      ],
+      "loss_last": [
+        258406.515625,
+        5289.524793624878
+      ],
+      "loss_evals": 42
+    },
+    "B5": {
+      "seconds": 14.67605796828866,
+      "rgb_sha256": "584afe5b4d2faa7a6013075106ccbb9b2f2e832e015d3b187a6d66124c1e3d1e",
+      "loss_first": [
+        0.0,
+        87244.37713623047
+      ],
+      "loss_last": [
+        726441.0625,
+        8054.453134536743
+      ],
+      "loss_evals": 43
+    },
+    "B6": {
+      "seconds": 12.682083012536168,
+      "rgb_sha256": "1135f9eda1aead5028c19639d4d8efe98b6a65cf6e505b800dfdd57a7640e842",
+      "loss_first": [
+        0.0,
+        74089.7274017334
+      ],
+      "loss_last": [
+        663339.0625,
+        8045.444488525391
+      ],
+      "loss_evals": 43
+    }
+  },
+  "blind_sheet_sha256": "557d30b5c20d6c94e43e858d6b107065b5a1ef792df29a233c67b80199553885"
+}

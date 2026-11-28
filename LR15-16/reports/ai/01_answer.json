@@ -1,0 +1,7 @@
+{
+  "subject": "\"Editorial robotics festival poster, glowing articulated mechanical arm silhouette framing two small soccer robots and a ball, indoor field\"",
+  "theme": "\"two small soccer robots and a ball, indoor field\"",
+  "palette": "\"deep navy and amber\"",
+  "avoid": "\"no text, no logos, no people\"",
+  "guarantee": "Нет: запреты в промпте задают желаемое ограничение, но не гарантируют результат генерации. Модель может добавить надписи, эмблемы или человека; надёжнее проверять готовое изображение и при необходимости перегенерировать или уточнить негативные инструкции."
+}

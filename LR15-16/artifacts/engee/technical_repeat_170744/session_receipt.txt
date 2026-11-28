@@ -1,0 +1,10 @@
+platform=Engee 26.11.2-H1
+recorded_utc=2026-11-28T14:04:11.358
+julia=1.12.6
+workspace=/user/LR1516_A1_repeat
+before=d23606f8020e0aae5080d1337f040fed9e49306bde0ca6bd01d0227c3ef9521e
+after=dd202d1fd0ec89c2e67813bea1a56abd42c4c2e91ca8260f2b4cce6645d8dd3e
+archive_sha256=d0afc6c91308d43b44d3481c1f5487c87dd479ac066cdcd3bd53fcc639e7c7a6
+before_utc=2026-11-28T13:55:39.442
+launch=original notebook cell 1 via Engee Command Window
+fallback=background launch produced no logs; same Python command run in foreground

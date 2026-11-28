@@ -1,0 +1,360 @@
+{
+  "cells": {
+    "00": 11,
+    "01": 0,
+    "10": 0,
+    "11": 1
+  },
+  "observed": "1",
+  "expected": "61/72",
+  "kappa": "1",
+  "repeat_blind": false,
+  "by_image": {
+    "B5": [
+      {
+        "scores": [
+          3,
+          5,
+          3,
+          3
+        ],
+        "forbidden": 0,
+        "weighted": 3.4,
+        "accepted": false,
+        "note": ""
+      },
+      {
+        "scores": [
+          5,
+          3,
+          1,
+          3
+        ],
+        "forbidden": 0,
+        "weighted": 3.2,
+        "accepted": false,
+        "note": ""
+      }
+    ],
+    "B6": [
+      {
+        "scores": [
+          5,
+          5,
+          3,
+          5
+        ],
+        "forbidden": 0,
+        "weighted": 4.5,
+        "accepted": false,
+        "note": ""
+      },
+      {
+        "scores": [
+          5,
+          5,
+          1,
+          3
+        ],
+        "forbidden": 0,
+        "weighted": 3.6,
+        "accepted": false,
+        "note": ""
+      }
+    ],
+    "B2": [
+      {
+        "scores": [
+          5,
+          3,
+          3,
+          5
+        ],
+        "forbidden": 0,
+        "weighted": 4.1,
+        "accepted": false,
+        "note": ""
+      },
+      {
+        "scores": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "forbidden": 0,
+        "weighted": 3.0,
+        "accepted": false,
+        "note": ""
+      }
+    ],
+    "A4": [
+      {
+        "scores": [
+          3,
+          3,
+          5,
+          5
+        ],
+        "forbidden": 0,
+        "weighted": 3.9,
+        "accepted": false,
+        "note": ""
+      },
+      {
+        "scores": [
+          3,
+          1,
+          5,
+          5
+        ],
+        "forbidden": 0,
+        "weighted": 3.5,
+        "accepted": false,
+        "note": ""
+      }
+    ],
+    "A3": [
+      {
+        "scores": [
+          5,
+          3,
+          3,
+          5
+        ],
+        "forbidden": 0,
+        "weighted": 4.1,
+        "accepted": false,
+        "note": ""
+      },
+      {
+        "scores": [
+          5,
+          1,
+          3,
+          1
+        ],
+        "forbidden": 0,
+        "weighted": 2.9,
+        "accepted": false,
+        "note": ""
+      }
+    ],
+    "A5": [
+      {
+        "scores": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "forbidden": 0,
+        "weighted": 3.0,
+        "accepted": false,
+        "note": ""
+      },
+      {
+        "scores": [
+          5,
+          3,
+          3,
+          1
+        ],
+        "forbidden": 0,
+        "weighted": 3.3,
+        "accepted": false,
+        "note": ""
+      }
+    ],
+    "A2": [
+      {
+        "scores": [
+          5,
+          3,
+          3,
+          3
+        ],
+        "forbidden": 0,
+        "weighted": 3.7,
+        "accepted": false,
+        "note": ""
+      },
+      {
+        "scores": [
+          3,
+          3,
+          5,
+          3
+        ],
+        "forbidden": 0,
+        "weighted": 3.5,
+        "accepted": false,
+        "note": ""
+      }
+    ],
+    "A6": [
+      {
+        "scores": [
+          5,
+          5,
+          5,
+          5
+        ],
+        "forbidden": 0,
+        "weighted": 5.0,
+        "accepted": true,
+        "note": ""
+      },
+      {
+        "scores": [
+          5,
+          5,
+          5,
+          3
+        ],
+        "forbidden": 0,
+        "weighted": 4.6,
+        "accepted": true,
+        "note": ""
+      }
+    ],
+    "B3": [
+      {
+        "scores": [
+          5,
+          3,
+          3,
+          5
+        ],
+        "forbidden": 0,
+        "weighted": 4.1,
+        "accepted": false,
+        "note": ""
+      },
+      {
+        "scores": [
+          5,
+          1,
+          1,
+          5
+        ],
+        "forbidden": 0,
+        "weighted": 3.2,
+        "accepted": false,
+        "note": ""
+      }
+    ],
+    "A1": [
+      {
+        "scores": [
+          5,
+          3,
+          1,
+          3
+        ],
+        "forbidden": 0,
+        "weighted": 3.2,
+        "accepted": false,
+        "note": ""
+      },
+      {
+        "scores": [
+          5,
+          3,
+          1,
+          1
+        ],
+        "forbidden": 0,
+        "weighted": 2.8,
+        "accepted": false,
+        "note": ""
+      }
+    ],
+    "B1": [
+      {
+        "scores": [
+          5,
+          3,
+          1,
+          3
+        ],
+        "forbidden": 0,
+        "weighted": 3.2,
+        "accepted": false,
+        "note": ""
+      },
+      {
+        "scores": [
+          5,
+          3,
+          3,
+          3
+        ],
+        "forbidden": 0,
+        "weighted": 3.7,
+        "accepted": false,
+        "note": ""
+      }
+    ],
+    "B4": [
+      {
+        "scores": [
+          3,
+          3,
+          3,
+          5
+        ],
+        "forbidden": 0,
+        "weighted": 3.4,
+        "accepted": false,
+        "note": ""
+      },
+      {
+        "scores": [
+          3,
+          1,
+          1,
+          5
+        ],
+        "forbidden": 0,
+        "weighted": 2.5,
+        "accepted": false,
+        "note": ""
+      }
+    ]
+  },
+  "summary": {
+    "A": {
+      "mean_scores": [
+        4.333333333333333,
+        3,
+        3.5,
+        3.1666666666666665
+      ],
+      "mean_weighted": 3.625,
+      "accepted_by_both": [
+        "A6"
+      ]
+    },
+    "B": {
+      "mean_scores": [
+        4.333333333333333,
+        3.1666666666666665,
+        2.1666666666666665,
+        4
+      ],
+      "mean_weighted": 3.4916666666666667,
+      "accepted_by_both": []
+    }
+  },
+  "release": {
+    "decision": "доработать",
+    "all_six_accepted_by_both": {
+      "A": false,
+      "B": false
+    },
+    "kappa_pass": true,
+    "repeat_A1_matches": true,
+    "rights_registry_complete": true
+  }
+}
