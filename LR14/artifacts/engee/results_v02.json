@@ -1,0 +1,176 @@
+{
+  "date_utc": "2026-11-28T09:58:03.386492+00:00",
+  "source": {
+    "content": "content_c1.png",
+    "style": "style_hokusai.jpg",
+    "commons": "https://commons.wikimedia.org/wiki/File:Tsunami_by_hokusai_19th_century.jpg",
+    "reference_file": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Tsunami_by_hokusai_19th_century.jpg",
+    "model": "stabilityai/sd-turbo",
+    "revision": "b261bac6fd2cf515557d5d0707481eafa0485ec2",
+    "seed": 101,
+    "prompt": "editorial poster concept for a robotics festival, glowing mechanical arm silhouette, deep blue and amber palette, clean composition, no text, no logo, no people",
+    "threads": 2
+  },
+  "feature_weights": "VGG19_Weights.IMAGENET1K_V1",
+  "style_scale": 10000.0,
+  "python": "3.11.11",
+  "packages": {
+    "torch": "2.4.1+cpu",
+    "torchvision": "0.19.1+cpu",
+    "diffusers": "0.32.2",
+    "transformers": "4.57.6",
+    "Pillow": "11.1.0",
+    "numpy": "2.1.3"
+  },
+  "files": {
+    "journal.md": "d21218cbcab6618fd0c89c6aa5648b7d7236c4345b604077dddadd07b6de9350",
+    "lr14_variant2.py": "36fafda2284c8f2273c524eb3ab0c3e4f8728acd3ea743cef611957052588ea7",
+    "lab14_lib.py": "ea408f74cfa6d6efa91e6fdaa6a77dbdff8535e3985015b1988cedcedf95daa6",
+    "prep14.py": "59924599919676f3809ad7fc6ba9edb9a98729a98199ee3f8c254421c3cc9169",
+    "content_c1.png": "a7f1ae802fd5fed0b3624b7123ea08eda0ab53de07c7f2cbaa999eb9a673109d",
+    "style_hokusai.jpg": "30c170260de393f51bd592adacc6f0714b60f157c09744e9c5b6d46e6a613718"
+  },
+  "runs": {
+    "A": {
+      "config": {
+        "size": 192,
+        "content_layer": "relu4_2",
+        "style_layers": [
+          "relu1_1",
+          "relu2_1",
+          "relu3_1",
+          "relu4_1",
+          "relu5_1"
+        ],
+        "ratio": 0.01,
+        "init": "content",
+        "steps": 40,
+        "color": "full",
+        "seed": 101
+      },
+      "threads": 3,
+      "seconds": 27.088606137782335,
+      "evals": 43,
+      "sha256_rgb": "9eacb4bd7e8ad289fba1b09959e334f64054a85ad8f480e237f99ba5f5fd5006",
+      "loss_first": [
+        0.0,
+        87148.95248413086
+      ],
+      "loss_last": [
+        607382.25,
+        8087.72087097168
+      ],
+      "metrics": {
+        "content_dist": 0.3662,
+        "style_dist": 0.543,
+        "ssim": 0.8057,
+        "color_dist": 0.0061
+      }
+    },
+    "B": {
+      "config": {
+        "size": 192,
+        "content_layer": "relu4_2",
+        "style_layers": [
+          "relu1_1",
+          "relu2_1"
+        ],
+        "ratio": 0.01,
+        "init": "content",
+        "steps": 40,
+        "color": "full",
+        "seed": 101
+      },
+      "threads": 3,
+      "seconds": 22.62175454944372,
+      "evals": 43,
+      "sha256_rgb": "eac42549c494f5d9424047bea8014dd63689b554768741da551d378ebac2e6d8",
+      "loss_first": [
+        0.0,
+        2561.2977147102356
+      ],
+      "loss_last": [
+        14850.7255859375,
+        789.388045668602
+      ],
+      "metrics": {
+        "content_dist": 0.0583,
+        "style_dist": 1.0634,
+        "ssim": 0.9402,
+        "color_dist": 0.009
+      }
+    },
+    "A_repeat": {
+      "config": {
+        "size": 192,
+        "content_layer": "relu4_2",
+        "style_layers": [
+          "relu1_1",
+          "relu2_1",
+          "relu3_1",
+          "relu4_1",
+          "relu5_1"
+        ],
+        "ratio": 0.01,
+        "init": "content",
+        "steps": 40,
+        "color": "full",
+        "seed": 101
+      },
+      "threads": 3,
+      "seconds": 30.068465484306216,
+      "evals": 43,
+      "sha256_rgb": "9eacb4bd7e8ad289fba1b09959e334f64054a85ad8f480e237f99ba5f5fd5006",
+      "loss_first": [
+        0.0,
+        87148.95248413086
+      ],
+      "loss_last": [
+        607382.25,
+        8087.72087097168
+      ],
+      "metrics": {
+        "content_dist": 0.3662,
+        "style_dist": 0.543,
+        "ssim": 0.8057,
+        "color_dist": 0.0061
+      }
+    },
+    "A_threads1": {
+      "config": {
+        "size": 192,
+        "content_layer": "relu4_2",
+        "style_layers": [
+          "relu1_1",
+          "relu2_1",
+          "relu3_1",
+          "relu4_1",
+          "relu5_1"
+        ],
+        "ratio": 0.01,
+        "init": "content",
+        "steps": 40,
+        "color": "full",
+        "seed": 101
+      },
+      "threads": 1,
+      "seconds": 66.98822504281998,
+      "evals": 43,
+      "sha256_rgb": "69c734c0e84f60629b7392b5d4a3a7e0bff58cc14fd9c985e9b63b01f5cce424",
+      "loss_first": [
+        0.0,
+        87148.95248413086
+      ],
+      "loss_last": [
+        607049.25,
+        8092.55838394165
+      ],
+      "metrics": {
+        "content_dist": 0.3653,
+        "style_dist": 0.5434,
+        "ssim": 0.8064,
+        "color_dist": 0.0061
+      }
+    }
+  }
+}
