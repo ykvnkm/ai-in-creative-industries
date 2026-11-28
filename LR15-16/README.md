@@ -1,7 +1,7 @@
 # ЛР №15–16. Итоговая работа: конвейер генерации и стилизации изображений
 
 **Вариант 2** · оба слепых тура завершены. Решение по протоколу — **доработать обе серии**.
-Для повтора одногруппником приложен результат A1 за 17:18 МСК. Хеши совпали с паспортом.
+Повтор A1 выполнил одногруппник Иван 29.11.2026; хеши совпали с паспортом.
 
 **Отчёт:** [DOCX](Яковенко_Максим_Михайлович_Вариант_2_ЛР_15-16.docx) · [PDF](Яковенко_Максим_Михайлович_Вариант_2_ЛР_15-16.pdf).
 
@@ -32,8 +32,8 @@
 Контрольная прогонка комплекта передачи завершилась 28.11.2026 в 17:07:44 МСК
 в новой сессии Engee. SHA-256 RGB исходника и A1 совпали.
 Сохранены [результат технического прогона](artifacts/engee/technical_repeat_170744/repeat_A1.json) и [отпечатки сред](artifacts/engee/technical_repeat_170744/session_receipt.txt).
-Для повтора одногруппником сверены [JSON](artifacts/engee/packaged_repeat/repeat_A1.json),
-[PNG](artifacts/engee/packaged_repeat/repeat_A1.png) и [журнал](artifacts/engee/packaged_repeat/repeat_out.txt).
+Повтор одногруппника: [JSON](artifacts/engee/classmate_repeat/repeat_classmate.json),
+[PNG](artifacts/engee/classmate_repeat/repeat_classmate.png) и [журнал](artifacts/engee/classmate_repeat/log.txt).
 
 ## Как повторить
 
@@ -45,8 +45,9 @@
 референс, при необходимости устанавливает TorchVision и создаёт
 `v02/`. Во время слепой оценки оценщикам передаётся только лист и бланк.
 
-Для повторения одного кадра используется `LR1516_A1_repeat.zip`.
-В нём паспорт A1, референс, исходники и инструкция запуска в Engee.
+Для повторения одного кадра в новой среде Engee выполнить ячейку из
+[src/LR1516_repeat.jl](src/LR1516_repeat.jl): она скачивает из репозитория по коммиту
+`891f363` скрипт, библиотеки, паспорт и референс и пересчитывает A1.
 
 ## Что где лежит
 
@@ -56,7 +57,7 @@
 | [Блокнот Engee](artifacts/engee/LR1516_2.ngscript), [исходник Julia](src/LR1516_variant2.jl), [скрипт расчёта](src/lr1516_variant2.py) | Запуск этапов, сохранённый вывод ячеек и код обработки |
 | [Исходный паспорт](artifacts/engee/passport_run.json), [итоговый паспорт](artifacts/engee/passport.json), [метрики](artifacts/engee/metrics.json) | Среда, параметры, хеши, 18 результатов и решение о выпуске |
 | [Лист A](artifacts/engee/sheet_A.png), [лист B](artifacts/engee/sheet_B.png), [слепой лист](artifacts/engee/blind_sheet.png) | Исходники и финалы по темам, затем те же финалы без указания режима |
-| [Технический прогон 17:07](artifacts/engee/technical_repeat_170744/), [результат 17:18](artifacts/engee/packaged_repeat/) | JSON, PNG и журналы. Полные SHA-256 обоих звеньев сверены с исходным паспортом |
+| [Технический прогон 17:07](artifacts/engee/technical_repeat_170744/), [повтор одногруппника](artifacts/engee/classmate_repeat/) | JSON, PNG и журналы. Полные SHA-256 обоих звеньев сверены с исходным паспортом |
 | [Журнал эксперимента](reports/journal.md), [журнал ИИ](ai_journal.md) | Ход работы по времени, проверка ответов и объяснение решения по сериям |
 | [reports/rights.md](reports/rights.md), [оба слепых тура](reports/blind/), [бланк второго тура](reports/бланк_оценки_тур2.md) | Реестр, оценки и раскрытый после второго тура ключ |
 | [assignment](assignment) | Указания, выданные скрипты и демонстрационный вариант |

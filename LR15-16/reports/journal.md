@@ -3,7 +3,7 @@
 **Исполнитель:** Яковенко Максим Михайлович  
 **Вариант:** фестиваль робототехники × порядок нерезкого маскирования.
 
-## Хронология 28 ноября 2026 года
+## Хронология 28–29 ноября 2026 года
 
 Время указано по Москве. Протокол, бланки и файлы вывода связаны с отдельными
 пунктами ниже. Параметры и допуски из датированного
@@ -58,12 +58,14 @@
     [PNG](../artifacts/engee/technical_repeat_170744/repeat_A1.png),
     [журнал](../artifacts/engee/technical_repeat_170744/repeat_out.txt) и
     [запись о сессии](../artifacts/engee/technical_repeat_170744/session_receipt.txt).
-12. Для повтора одногруппником приложен результат A1 за 17:18 МСК.
-    [JSON](../artifacts/engee/packaged_repeat/repeat_A1.json) и
-    [журнал](../artifacts/engee/packaged_repeat/repeat_out.txt) содержат одинаковые
-    хеши исходника и финала. Оба совпали с паспортом. SHA-256 массива RGB
-    [сохранённого PNG](../artifacts/engee/packaged_repeat/repeat_A1.png)
-    пересчитан отдельно и совпал с записью в JSON.
+12. 29.11.2026 повтор A1 выполнил одногруппник Иван в своей среде Engee.
+    [Ячейка](../src/LR1516_repeat.jl) скачала из репозитория по коммиту `891f363`
+    скрипт, три библиотеки, паспорт и референс; веса моделей загружены заново,
+    TorchVision установлен в ходе запуска. В 01:09:19 МСК записан
+    [результат](../artifacts/engee/classmate_repeat/repeat_classmate.json).
+    SHA-256 RGB исходника и финала совпали с паспортом. Сохранены также
+    [PNG](../artifacts/engee/classmate_repeat/repeat_classmate.png) и
+    [журнал запуска](../artifacts/engee/classmate_repeat/log.txt).
 
 ## Данные и контроль сравнения
 
@@ -89,7 +91,7 @@
 | Генерация | [Исходник raw1](../artifacts/engee/raw1.png), [паспорт исходного прогона](../artifacts/engee/passport_run.json) | Размер, seed, модель, ревизия, число потоков и хеш RGB каждого из шести файлов. |
 | Обработка | [Ход расчёта](../artifacts/engee/progress.json), [лист A](../artifacts/engee/sheet_A.png), [лист B](../artifacts/engee/sheet_B.png) | По шесть финалов, первые и последние потери, число оценок L-BFGS и SHA-256. |
 | Оценка | [Метрики](../artifacts/engee/metrics.json), [вывод Python](../artifacts/engee/out_v02.txt) | По шесть строк A и B, соответствие seed и порядок тем. |
-| Повтор по паспорту | [Технический прогон 17:07](../artifacts/engee/technical_repeat_170744/), [результат 17:18](../artifacts/engee/packaged_repeat/) | Для обеих записей сопоставлены хеши исходника, финала и RGB сохранённого PNG. |
+| Повтор по паспорту | [Технический прогон 17:07](../artifacts/engee/technical_repeat_170744/), [повтор одногруппника](../artifacts/engee/classmate_repeat/) | Для обеих записей сопоставлены хеши исходника, финала и RGB сохранённого PNG. |
 
 ## Разбор результатов
 
@@ -142,7 +144,7 @@ SHA-256 с финалами. Таким способом проверена вс
 | [12:50:28](../artifacts/engee/repeat_A1.json) | Повтор отдельным процессом, исходник и A1 совпали. |
 | [16:31:15](../artifacts/engee/repeat_A1_isolated.json) | Пересчёт из чистой папки в Engee, оба хеша совпали. |
 | [17:07:44](../artifacts/engee/technical_repeat_170744/repeat_A1.json) | После перезапуска Engee результат совпал, отпечаток среды изменился. |
-| [17:18](../artifacts/engee/packaged_repeat/repeat_A1.json) | К проверке повтора одногруппником приложены результат, журнал и финальный PNG. Хеши в файлах совпали с паспортом. |
+| [29.11, 01:09](../artifacts/engee/classmate_repeat/repeat_classmate.json) | Повтор выполнил одногруппник Иван в своей среде Engee. Хеши исходника и финала совпали с паспортом. |
 
 ## Сопоставление с гипотезами и следующий опыт
 

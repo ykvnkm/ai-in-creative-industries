@@ -572,14 +572,17 @@
       }
     },
     "other_student": {
-      "status": "результат повтора приложен",
-      "source": "packaged_repeat/repeat_A1.json",
-      "image": "packaged_repeat/repeat_A1.png",
-      "journal": "packaged_repeat/repeat_out.txt",
-      "finished_utc": "2026-11-28T14:18:00.000000+00:00",
+      "status": "выполнен",
+      "performed_by": "Иван, одногруппник",
+      "source": "classmate_repeat/repeat_classmate.json",
+      "image": "classmate_repeat/repeat_classmate.png",
+      "journal": "classmate_repeat/log.txt",
+      "finished_utc": "2026-11-28T22:09:19.598854+00:00",
       "raw": "844effe66e06ff946efd33185fafa1d47935fbb1879d9c3b37a65def23daa073",
       "final": "34db64d00016dfdfe52a4c89526bc93263905f2055d8786250fa16e84d3e6211",
-      "matches_passport": true
+      "matches_passport": true,
+      "inputs": "скачаны из репозитория по коммиту 891f3631af7f2fe40c1e07f295c16a0d5b58addf",
+      "launch_cell": "src/LR1516_repeat.jl"
     },
     "original_passport": {
       "file": "passport_run.json",
